@@ -1,0 +1,24 @@
+Filesystem                                        Size  Used Avail Use% Mounted on
+tmpfs                                             772M  2.2M  769M   1% /run
+rpool/ROOT/ubuntu_zh8hd9                          889G  3.7G  885G   1% /
+rpool/ROOT/ubuntu_zh8hd9/srv                      885G  128K  885G   1% /srv
+rpool/ROOT/ubuntu_zh8hd9/usr/local                885G  128K  885G   1% /usr/local
+rpool/ROOT/ubuntu_zh8hd9/var/games                885G  128K  885G   1% /var/games
+rpool/ROOT/ubuntu_zh8hd9/var/lib                  887G  2.0G  885G   1% /var/lib
+rpool/ROOT/ubuntu_zh8hd9/var/lib/AccountsService  885G  128K  885G   1% /var/lib/AccountsService
+rpool/ROOT/ubuntu_zh8hd9/var/lib/NetworkManager   885G  256K  885G   1% /var/lib/NetworkManager
+rpool/ROOT/ubuntu_zh8hd9/var/lib/apt              885G  131M  885G   1% /var/lib/apt
+rpool/ROOT/ubuntu_zh8hd9/var/lib/dpkg             885G   34M  885G   1% /var/lib/dpkg
+rpool/ROOT/ubuntu_zh8hd9/var/log                  885G   15M  885G   1% /var/log
+rpool/ROOT/ubuntu_zh8hd9/var/mail                 885G  128K  885G   1% /var/mail
+rpool/ROOT/ubuntu_zh8hd9/var/snap                 885G  1.7M  885G   1% /var/snap
+rpool/ROOT/ubuntu_zh8hd9/var/spool                885G  128K  885G   1% /var/spool
+rpool/ROOT/ubuntu_zh8hd9/var/www                  885G  128K  885G   1% /var/www
+tmpfs                                             3.8G  4.0K  3.8G   1% /dev/shm
+tmpfs                                             5.0M  8.0K  5.0M   1% /run/lock
+efivarfs                                          374K  301K   69K  82% /sys/firmware/efi/efivars
+rpool/USERDATA/home_tgvc86                        886G  1.1G  885G   1% /home
+rpool/USERDATA/root_tgvc86                        885G  128K  885G   1% /root
+bpool/BOOT/ubuntu_zh8hd9                          1.8G  103M  1.7G   6% /boot
+/dev/sda1                                         1.1G  6.2M  1.1G   1% /boot/efi
+tmpfs                                             772M  2.6M  769M   1% /run/user/1000
